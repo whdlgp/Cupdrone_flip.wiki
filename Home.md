@@ -10,4 +10,4 @@ whdlgp@gmail.com
 
 Welcome to the Cupdrone_flip wiki!
 
-[Flip은 어떻게 하는가](https://github.com/whdlgp/Cupdrone_flip_test/wiki/Flip%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%98%EB%8A%94%EA%B0%80%3F)
+- [[Flip은 어떻게 하는가]]
