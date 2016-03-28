@@ -4,7 +4,7 @@
 **네이버 카페 OROCA 에서 오픈소스로 진행하였던 SkyRover Nano(BaseFlight 기반)을 이용하여 진행하였습니다.**
 **하드웨어는 SteamMaker 의 Cupdrone을 이용하였습니다.**
 
-OROCA : http://cafe.naver.com/openrt
+OROCA : http://cafe.naver.com/openrt  
 SteamMaker : steammaker.co.kr
 
 *조영광*
