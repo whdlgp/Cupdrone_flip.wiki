@@ -17,6 +17,7 @@ Welcome to the Cupdrone_flip wiki!
 - [[소스의 대략적 구조]]
 - [[flipStepScheduler]]
 - [[flipStateMachin]]
+- [[System Identification(시스템 식별)]]
 - [[그 이외 부분 : 디버깅을 위한 debugPrint]]
 - [[그 이외 부분 : logging을 위한 부분]]
 - [[해결해야 할 문제]]
