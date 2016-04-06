@@ -115,7 +115,7 @@ pidPrimary  : 기존에 있는 함수로, rcCommand에 저장된 각도를 유�
 pidGyrorate : 각속도(돌아가는 속도)를 제어한다. rcCommand에 저장된 각속도를 유지하기 위해 동작한다.
 ```
 
-pidPrimary의 목표량이 되는 rcCommand는 -500~500 값을 가지고, pidMultiWii등 내장된 컨트롤러 에서 0~50 degree를 의미한다.  
+pidPrimary의 목표량이 되는 rcCommand는 -500~500 값을 가지고, pidMultiWii등 내장된 컨트롤러 에서 -50~50 degree를 의미한다.  
 예로 250이면 25 degree를 유지하려 하고, -300이면 -30 degree를 유지하려 한다.
 
 pidGyrorate는 각속도 제어를 위한 컨트롤러이다. 목표량이 되는 rcCommand는 -500~500(기존 컨트롤러와 맞추려고)를 가지고, -2000~2000 degree/sec 를 의미한다.  
