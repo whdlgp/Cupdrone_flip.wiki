@@ -19,7 +19,8 @@ Welcome to the Cupdrone_flip wiki!
 - [[flipStateMachin]]
 - [[System Identification(시스템 식별)]]
 - [[그 이외 부분 : 디버깅을 위한 debugPrint]]
-- [[그 이외 부분 : logging을 위한 부분]]
+- [[그 이외 부분 : logging을 위한 부분]]  
+- [[그 이외 부분 : logging을 위한 부분(추가)]]
 - [[해결해야 할 문제]]
 
 - [[참고 : APM의 Flip 관련 소스]]
